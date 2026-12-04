@@ -6,7 +6,7 @@ import urllib.request
 class WikiApiClient:
     """Клиент для выполнения поисковых запросов к API Википедии."""
 
-    BASE_URL = "https://wikipedia.org"
+    BASE_URL = "https://wikipedia.org" + "/w/api.php"
 
     def search(self, query: str) -> str:
         """Отправляет поисковый запрос и возвращает JSON-строку."""
